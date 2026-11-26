@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: ObjectiveScroll
 ## Notes: Adds a scrollbar to the WoW Forever quest list
-## Author: 1nderr
+## Author: 1nder
 ## Version: @project-version@
 ## Category: Quests
 ## IconTexture: Interface\AddOns\ObjectiveScroll\icon.png
